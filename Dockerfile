@@ -20,4 +20,4 @@ COPY --from=base --chown=gunicorn:gunicorn /git/search_vulns .
 RUN pip install --no-cache-dir -e ".[web]" --break-system-packages
 
 EXPOSE 8000
-CMD [ "search_vulns.web_server:app", "--workers", "4" ]
+CMD [ "search_vulns.web_server:app" ]
